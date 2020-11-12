@@ -162,6 +162,10 @@ Starting kernel ...
 
 From now on, to try one new kernel you just need to run the copy command above and reset the board. No more SD Card flashing!
 
+Please notice that the rootfs will still be loaded from the SD Card, so you kernel should be monolithic (or at least, the modules should not change in between successive builds)
+This already covers a lot of cases, but for module development you will need to setup a kernel to use a rootfs from an NFS server.
+For this you can follow the [[Rootfs over NFS]] guide.
+
 ### Final note
 You might have noticed the following errors in the boot sequence:
 ```
