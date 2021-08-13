@@ -56,7 +56,7 @@ rfkill: Cannot open RFKILL control device
 rfkill: Cannot get wiphy information
 ```
 
-### Getting the network information via DHCP
+### Assigning network parameters via DHCP
 ```
 # dhcpcd -iwlan0
 sending commands to dhcpcd process
