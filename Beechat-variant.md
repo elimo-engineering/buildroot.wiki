@@ -134,3 +134,11 @@ Event: time 1842.476957, -------------- SYN_REPORT ------------
 ```
 
 # User LED
+
+The User LED is exposed via the standard Linux `sysfs` interface.
+
+The LED name is `beechat:main:usr`, so it can be turned on/off by writing 1/0 to `/sys/class/leds/beechat:main:usr/brightness`
+
+For example:
+
+```# echo "1" > /sys/class/leds/beechat\:main\:usr/brightness```
