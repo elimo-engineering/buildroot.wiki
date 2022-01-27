@@ -39,7 +39,8 @@ An application running on the device can access the serial port by operating on 
 ## STA mode
 
 ### Setting credentials 
-```# wpa_passphrase "TestSSID" "TestPassword" > /etc/wpa_supplicant.conf
+```
+# wpa_passphrase "TestSSID" "TestPassword" > /etc/wpa_supplicant.conf
 # cat /etc/wpa_supplicant.conf
 network={
         ssid="TestSSID"
@@ -117,7 +118,8 @@ The input device is `/dev/input/event0`
 
 The keycode generated is `KEY_ENTER`
 
-```# evtest /dev/input/event0
+```
+# evtest /dev/input/event0
 Input driver version is 1.0.1
 Input device ID: bus 0x19 vendor 0x1 product 0x1 version 0x100
 Input device name: "1c22800.lradc"
@@ -141,4 +143,6 @@ The LED name is `beechat:main:usr`, so it can be turned on/off by writing 1/0 to
 
 For example:
 
-```# echo "1" > /sys/class/leds/beechat\:main\:usr/brightness```
+```
+# echo "1" > /sys/class/leds/beechat\:main\:usr/brightness
+```
