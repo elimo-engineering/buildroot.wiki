@@ -29,8 +29,8 @@ tmpfs                    57.3M     28.0K     57.3M   0% /run
 
 # Data over USB
 
-When connected to a host over USB, the device behave as a peripheral, and exposes an ACM/CDC usb device. 
-This means that any modern OS will see it as a serial port.
+When connected to a host over USB, the board behaves as a USB device, and exposes USB CDC/ACM endpoints (i.e. a virtual serial port).
+This means that any modern OS will see it as a serial port, without the need for special drivers.
 
 An application running on the device can access the serial port by operating on `/dev/ttyGS0`
 
